@@ -12,8 +12,19 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```python
+def result(a, b):
+    print("Modulo:", a % b)
+
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+result(x, y)
+```
 
 ## Output
 
+![Output for Question-2.py](screenshots/Question-2.png)
+
 ## Result
+
+Thus, the program was executed successfully and the output was verified.
